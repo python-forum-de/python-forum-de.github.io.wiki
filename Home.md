@@ -1,0 +1,13 @@
+# Willkommen im Wiki zu den [Python-Forum](https://www.python-forum.de/) Projekten
+
+# Benutzernamen
+
+Zuordnung von Benutzernamen aus dem Python-Forum zu Github-Benutzern (alphabetisch sortiert):
+
+* [BlackJack](https://www.python-forum.de/memberlist.php?mode=viewprofile&u=741) → [marrin](https://github.com/marrin)
+* [Dav1d](https://www.python-forum.de/memberlist.php?mode=viewprofile&u=8989) → [Dav1dde](https://github.com/Dav1dde)
+* [Py19917062](https://www.python-forum.de/memberlist.php?mode=viewprofile&u=8107) → [psython](https://github.com/psython)
+* [Pygoscelis Papua](https://www.python-forum.de/memberlist.php?mode=viewprofile&u=16048) → [cpdef](https://github.com/cpdef)
+* [sebastian0202](https://www.python-forum.de/memberlist.php?mode=viewprofile&u=17403) → [sebastian2443](https://github.com/sebastian2443)
+* [snafu](https://www.python-forum.de/memberlist.php?mode=viewprofile&u=6482) → [seblin](https://github.com/seblin)
+
