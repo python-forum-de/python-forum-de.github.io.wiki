@@ -11,7 +11,10 @@ seblin        | **-- jetzt --** |
 TCRserver     |                 | Wer ist das überhaupt? Hat noch nichts gesagt	
 
 Nach Monaten:	
- Monat              | Mitglieder
-------------------- | ----------
+
+ Monat              | Mitglieder 
+------------------- | ---------- 
 **August/jetzt**    | marrin;seblin
 September           | cpdef;Davi1dde
+Oktober             | Kebap;miracle173
+November            | psython;sebastian2443
