@@ -13,7 +13,7 @@ die Anfrage zu genehmigen.
 5. Entstehen Widersprüche wird die Anfrage abgelehnt, bis eine Lösung gefunden wurde, 
 in welcher kein Widerspruch mehr herrscht.
 
-6. Die QAs wechseln monatlich, siehe [QA Plan](https://github.com/orgs/python-forum-de/teams/QA Plan)
+6. Die QAs wechseln monatlich, siehe [QA Plan](https://github.com/orgs/python-forum-de/teams/QA-Plan)
 
 
 
