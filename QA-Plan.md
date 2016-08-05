@@ -28,4 +28,3 @@ Oktober             | Kebap;miracle173
 November            | psython;sebastian2443
 
 Wenn jemand noch wünsche hat, kann er diese noch gerne mitteilen oder selbst hier eintragen.
-(selbst eintragen bitte nur solange sie sich nicht mit den anderen stören, sonst bitte fragen)
