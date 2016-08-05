@@ -16,7 +16,7 @@ unter dem in der liste gewählt werden, welcher von den beiden QAs weiter oben i
 1. Wenn man unten in der Liste angekommen ist, fängt es oben wieder an.
 
 1. Wenn man nicht QA seien will (aus welchem Grund auch immer) kann man das in die Anmerkung durch
-einen Strich (' - ') zeigen.
+einen Strich (- oder –) zeigen.
 
 Nach Monaten:	
 
