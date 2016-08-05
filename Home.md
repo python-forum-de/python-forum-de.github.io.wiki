@@ -7,6 +7,8 @@
 Zuordnung von Benutzernamen aus dem Python-Forum zu Github-Benutzern
 und zu den Teams (alphabetisch sortiert):
 
+_Erfahrungsgrad: (Stufen von 1-9; 1-3 Anfänger, 4-6 Fortgeschrittener, 7-9 Profi)_
+
 Python-Forum | Github  | Teams  | Erfahrungsgrad
 -------------| ------- | ------ | --------------
 [BlackJack](https://www.python-forum.de/memberlist.php?mode=viewprofile&u=714) | [marrin](https://github.com/marrin) | [QAs](https://github.com/orgs/python-forum-de/teams/qualitatsprufer),[Profis](https://github.com/orgs/python-forum-de/teams/profis)| 6-9
