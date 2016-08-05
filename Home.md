@@ -1,6 +1,6 @@
 # Willkommen im Wiki zu den [Python-Forum](https://www.python-forum.de/) Projekten
 
-[Hier geht es zu den Regeln für das Übernehmen von Pull requests](https://github.com/python-forum-de/python-forum-de.github.io/wiki/Regeln-für-Pull-requests)
+[Hier](https://github.com/python-forum-de/python-forum-de.github.io/wiki/Regeln-für-Pull-requests)  geht es zu den Regeln für das Übernehmen von Pull requests.
 
 # Benutzernamen
 
