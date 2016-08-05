@@ -1,4 +1,4 @@
-**[Hauptthread](https://www.python-forum.de/viewtopic.php?f=6&t=38779)**
+###[Hauptthread](https://www.python-forum.de/viewtopic.php?f=6&t=38779)
 ####Abstimmungen
 
 * [erste Abstimmung](https://www.python-forum.de/viewtopic.php?f=6&t=38872)
