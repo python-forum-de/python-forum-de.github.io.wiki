@@ -1,4 +1,4 @@
-  Mitglied    | Monat           | Begründung (Optional)
+  Mitglied    | Monat           | Anmerkung (Optional)
   ----------- | --------------- |---------------------
 marrin        | **-- jetzt --** |
 Dav1dde       | September       |	
@@ -9,6 +9,14 @@ cpdef         | September       | würde gerne im September, weil ich im Nov. Vo
 sebastian2443 | November        |
 seblin        | **-- jetzt --** |
 TCRserver     |                 | Wer ist das überhaupt? Hat noch nichts gesagt	
+
+1. Wenn es keine speziellen wünsche gibt, soll als nächster immer der Nächstmögliche
+unter dem in der liste gewählt werden, welcher von den beiden QAs weiter oben in der Liste ist.
+
+1. Wenn man unten in der Liste angekommen ist, fängt es oben wieder an.
+
+1. Wenn man nicht QA seien will (aus welchem Grund auch immer) kann man das in die Anmerkung durch
+einen Strich (' - ') zeigen.
 
 Nach Monaten:	
 
