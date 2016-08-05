@@ -6,3 +6,5 @@ Damit Verbesserungen im Master-Branch übernommen werden, müssen bestimmte Vora
 Sobald die **Mehrheit** des Teams sich für die Anfrage aussprechen, ist das Mergen genehmigt.
 
 3. Wird die Mehrheit innerhalb der 3 Tage nicht erreicht, erhalten die Qualitätsprüfer eine zusätzliche Stimme.
+
+(Regeln vom 05.08.16)
