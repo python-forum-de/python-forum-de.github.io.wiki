@@ -1,5 +1,5 @@
-| Mitglied    | Monat           | Begründung (Optional)
-| ----------- | --------------- |---------------------
+  Mitglied    | Monat           | Begründung (Optional)
+  ----------- | --------------- |---------------------
 marrin        | **-- jetzt --** |
 Dav1dde       | September       |	
 Kebap         | Oktober         |
@@ -11,6 +11,7 @@ seblin        | **-- jetzt --** |
 TCRserver     |                 | Wer ist das überhaupt? Hat noch nichts gesagt	
 
 Nach Monaten:	
-|Monat              | Mitglieder
-|------------------ | ----------
+ Monat              | Mitglieder
+------------------- | ----------
 **August/jetzt**    | marrin;seblin
+September           | cpdef;Davi1dde
