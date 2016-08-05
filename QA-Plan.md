@@ -11,6 +11,6 @@ seblin        | **-- jetzt --** |
 TCRserver     |                 | Wer ist das überhaupt? Hat noch nichts gesagt	
 
 Nach Monaten:	
-Monat              | Mitglieder
------------------- | ----------
-**August/jetzt**   | marrin; seblin
+|Monat              | Mitglieder
+|------------------ | ----------
+**August/jetzt**    | marrin;seblin
