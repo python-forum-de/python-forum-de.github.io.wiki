@@ -1,11 +1,16 @@
-| Mitglied | Monat | Begründung (Optional)
-| -------- | ----- | ---------------------
-marrin | **-- jetzt --** |
-Dav1dde | September |	
-Kebap | Oktober |
-miracle173 | Oktober |		
-psython | November |
-cpdef | September | würde gerne im September, weil ich im Nov. Vorabi habe ...
-sebastian2443 | November |
-seblin | **-- jetzt --** |
-TCRserver | | Wer ist das überhaupt? Hat noch nichts gesagt		
+| Mitglied    | Monat           | Begründung (Optional)
+| ----------- | --------------- |---------------------
+marrin        | **-- jetzt --** |
+Dav1dde       | September       |	
+Kebap         | Oktober         |
+miracle173    | Oktober         |		
+psython       | November        |
+cpdef         | September       | würde gerne im September, weil ich im Nov. Vorabi habe ...
+sebastian2443 | November        |
+seblin        | **-- jetzt --** |
+TCRserver     |                 | Wer ist das überhaupt? Hat noch nichts gesagt	
+
+Nach Monaten:	
+Monat              | Mitglieder
+------------------ | ----------
+**August/jetzt**   | marrin; seblin
