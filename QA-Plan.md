@@ -3,7 +3,7 @@
 marrin        | **-- jetzt --** |
 Dav1dde       | September       |	
 Kebap         | Oktober         |
-miracle173    | Oktober         |		
+miracle173    | ---             |ich kann vermutlich bis Ende Oktober kaum Zeit für das Projekt aufbringen		
 psython       | November        |
 cpdef         | September       | würde gerne im September, weil ich im Nov. Vorabi habe ...
 sebastian2443 | November        |
@@ -24,7 +24,7 @@ Nach Monaten:
 ------------------- | ---------- 
 **August/jetzt**    | marrin;seblin
 September           | cpdef;Davi1dde
-Oktober             | Kebap;miracle173
+Oktober             | Kebap;
 November            | psython;sebastian2443
 
 Wenn jemand noch wünsche hat, kann er diese noch gerne mitteilen oder selbst hier eintragen.
