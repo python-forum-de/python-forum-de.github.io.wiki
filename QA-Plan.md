@@ -24,7 +24,7 @@ Nach Monaten:
 ------------------- | ---------- 
 **August/jetzt**    | marrin;seblin
 September           | cpdef;Davi1dde
-Oktober             | Kebap;
+Oktober             | Kebap;---
 November            | psython;sebastian2443
 
 Wenn jemand noch wünsche hat, kann er diese noch gerne mitteilen oder selbst hier eintragen.
