@@ -1,6 +1,3 @@
-
-# Regeln
-
 Willkommen im [deutschen Python-Forum](https://www.Python-forum.de/).  Hier helfen Python-Programmierer einander, und auch Dir helfen wir gern.  Allerdings solltest Du die folgenden Punkte beachten.  Du erhöhst dadurch deine Chance auf Antworten beträchtlich!  Bei groben Verstößen gegen Netiquette oder anderes fühlen sich die Moderatoren/Administratoren mitunter zum eingreifen gezwungen.
 
 1. Wenn ein Problem auftaucht, zuerst probieren es zu lösen indem:
