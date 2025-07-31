@@ -2,6 +2,6 @@ Das [Python-Forum](https://www.python-forum.de/) ist eine populäre Anlaufstelle
 
 Bei Fragen kann man sich immer an einen der [Moderatoren](https://www.python-forum.de/memberlist.php?mode=team) richten.
 
-Das Forum besitzt analog zum [IRC Channel](IRC%20Channel) auch eine eigene [Zitateseite](Forum/Zitate), die aber bisher nicht ganz so aktiv ist.
+Das Forum besitzt analog zum [IRC Channel](IRC%20Channel) auch eine eigene [Zitateseite](Forum%20Zitate), die aber bisher nicht ganz so aktiv ist.
 
-Sowohl die [Forumsregeln](Forum/Regeln) als auch das [Impressum](Impressum) sind hier im Wiki hinterlegt.
+Sowohl die [Forumsregeln](Forum%20Regeln) als auch das [Impressum](Impressum) sind hier im Wiki hinterlegt.
